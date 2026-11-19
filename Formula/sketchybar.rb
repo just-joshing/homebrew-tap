@@ -9,9 +9,9 @@ class Sketchybar < Formula
   homepage "https://github.com/FelixKratz/SketchyBar"
   # SketchyBar 2.24.1 plus the macOS 27 MenuBarAgent click fix (FelixKratz/SketchyBar#852).
   # Go back to felixkratz/formulae/sketchybar once upstream ships that fix.
-  url "https://github.com/just-joshing/SketchyBar/archive/6526e338890452c52c8dcf3a4b39a8e7d69484c4.tar.gz"
+  url "https://github.com/just-joshing/SketchyBar/archive/527f407d40f3364366e34914a4b5a1950ace1feb.tar.gz"
   version "2.24.1-menubar-agent"
-  sha256 "f19c6dcf4912974999e75202d9b796f9fbad0226dc8ba91790a7dffc3e82b1d6"
+  sha256 "58ced69b031f2e09dea398e296e625a662e1849374fcd2acf170964fa4ef3a43"
   license "GPL-3.0-only"
   head "https://github.com/just-joshing/SketchyBar.git", branch: "fix/macos27-menubar-agent"
 
