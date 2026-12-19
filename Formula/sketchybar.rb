@@ -7,13 +7,13 @@ class Sketchybar < Formula
   env :std
   desc "Custom macOS statusbar with shell plugin, interaction and graph support"
   homepage "https://github.com/FelixKratz/SketchyBar"
-  # SketchyBar 2.24.1 plus the macOS 27 MenuBarAgent click fix (FelixKratz/SketchyBar#852).
+  # SketchyBar master (through 6b11356, Dec 15) plus the macOS 27 MenuBarAgent click fix (FelixKratz/SketchyBar#892).
   # Go back to felixkratz/formulae/sketchybar once upstream ships that fix.
-  url "https://github.com/just-joshing/SketchyBar/archive/527f407d40f3364366e34914a4b5a1950ace1feb.tar.gz"
-  version "2.24.1-menubar-agent"
-  sha256 "58ced69b031f2e09dea398e296e625a662e1849374fcd2acf170964fa4ef3a43"
+  url "https://github.com/just-joshing/SketchyBar/archive/456546f35e1d12067186136078f76b493c09b6cf.tar.gz"
+  version "2.24.1.20261215-menubar-agent"
+  sha256 "b4ba41a6f8c13dd517cd03b79fc26fdd691593e85e0632b20dba6cf28928dd7c"
   license "GPL-3.0-only"
-  head "https://github.com/just-joshing/SketchyBar.git", branch: "fix/macos27-menubar-agent"
+  head "https://github.com/just-joshing/SketchyBar.git", branch: "build/menubar-agent"
 
   def clear_env
     ENV.delete("CFLAGS")
